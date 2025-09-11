@@ -1,12 +1,12 @@
 # View Component Definition
 
-1. A view component is defined as a reusable piece of erb partial accessed using a view helper defined in module UiHelper.
+1. A view component is a reusable piece of erb partial accessed via a view helper included module UiHelper.
 2. Name of components should end with “_component” eg: `menu_component`
 3. Parameters aka props - A component can accept a preset list of parameters or properties.
-4. All the parameters should be keyword arguments.
+4. All the parameters should be keyword arguments. (Set sensible defaults for keyword arguments)
 5. A component may validate the properties to ensure that the component can render properly.
-6. A component may or may not have an associated stimulus controller
-7. The stimulus controller should have the same name as that of the component
+6. A component may have an associated stimulus controller
+7. The stimulus controller should have the same name as that of the view component. eg: `menu_controller.js` for `menu_component`
 8. Each defined component will have an html partial
 9. Every component should have a root level element with a unique id.
 10. The id should match the component name ie: example_component should have an id field `example-component`
