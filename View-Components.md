@@ -1,6 +1,6 @@
 # View Component Definition
 
-1. A view component is a reusable piece of erb partial accessed via a view helper included module UiHelper.
+1. A view component is a reusable piece of erb partial accessed via a view helper included module `UiHelper`.
 2. Name of components should end with “_component” eg: `menu_component`
 3. Parameters aka props - A component can accept a preset list of parameters or properties.
 4. All the parameters should be keyword arguments. (Set sensible defaults for keyword arguments)
