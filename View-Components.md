@@ -13,18 +13,16 @@
 
 ## Where to keep the erb partials (code organization)
 
-1. Erb partials can be kept in view/ui directory or views/ui/app directory
-2. view/ui is meant for more generic components such as buttons, typography etc
-3. view/ui/app is meant for application specific components such as course_list_component, course_card_component
-4. Components can be organized into sub directories under these main directories, in that case main erb file should be named as the directory name.
+1. Erb partials can be kept in view/view_components directory
+2. Components can be organized into multiple files in that case main erb file/files should be named with the matching component name
 
 eg:
 
 - views
  - view_components
-   - course_list
-     - _course_list.html.erb
-     - _course_list_item.html.erb
+   - button_component
+     - _outline_button.html.erb
+     - _solid_button.html.erb
 
 
 
