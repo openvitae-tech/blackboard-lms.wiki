@@ -21,11 +21,10 @@
 eg:
 
 - views
- - ui
-   - app
-     - course_list
-       - _course_list.html.erb
-       - _course_list_item.html.erb
+ - view_components
+   - course_list
+     - _course_list.html.erb
+     - _course_list_item.html.erb
 
 
 
